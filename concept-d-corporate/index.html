@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Lisata Therapeutics, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Lisata Therapeutics, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/lisata-ir-concept/
+  Styled from the company's own CORPORATE website (https://www.lisata.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. This build (lisata.com) uses:
+    1 photo hero -> 2 image + text split -> 3 circle-topped card -> 4 dark photo band.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Re-module a slide if the site has no such
+  module. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="Lisata Therapeutics, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1: Overview -->
+    <section class="slide m-hero" data-index="0">
+      <!-- Module: lisata.com homepage masthead (its photo, dark band, white Roboto title) -->
+      <img class="d-photo" src="assets/slide-1.jpg" alt="Illustrative image: a girl hugging an older man in a sunlit field, from lisata.com">
+      <span class="hero-cap">Illustrative image</span>
+      <div class="hero-panel">
+        <h2>A New Focus: Cardioendocrine Disease</h2>
+        <p class="hero-desc">With its September 2026 acquisition of Marea Therapeutics, Lisata is developing antibodies for severe hypertriglyceridemia and acromegaly.</p>
+      </div>
+    </section>
+
+    <!-- Slide 2: MAR001 -->
+    <section class="slide m-split" data-index="1">
+      <!-- Module: lisata.com "Broad, Clinical-Stage Pipeline" image + text split -->
+      <figure class="split-fig"><img class="split-photo" src="assets/slide-2.jpg" alt="Illustrative image: a scientist at a microscope, from lisata.com"><figcaption>Illustrative image</figcaption></figure>
+      <div class="split-card">
+        <h2>MAR001 Met Its Phase&nbsp;2b Primary Endpoint</h2>
+        <p class="split-body">Triglycerides fell at every dose in TYDAL-TIMI 78 Part A, in patients with baseline levels of 150&#8211;880 mg/dL.</p>
+        <div class="d-stats"><div class="d-stat"><p class="d-value">39&#8211;46%</p><p class="d-label">Placebo-adjusted reduction, week 12, by dose</p></div><div class="d-stat"><p class="d-value">NEJM</p><p class="d-label">Published November 2026</p></div></div>
+      </div>
+    </section>
+
+    <!-- Slide 3: MAR002 -->
+    <section class="slide m-card" data-index="2">
+      <!-- Module: lisata.com news card (purple circle icon over a white shadowed card) -->
+      <div class="card">
+        <span class="card-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="11" width="32" height="29" rx="3"/><path d="M8 19H40M16 7V14M32 7V14M17 29L22 34L32 25"/></g></svg></span>
+        <p class="d-eyebrow">MAR002 &middot; Acromegaly</p>
+        <h2>Designed for Dosing Every Two Weeks</h2>
+        <p class="split-body">MAR002 blocks the growth hormone receptor. Its target profile is 26 injections a year, versus 365 for daily pegvisomant.</p>
+        <div class="d-stats"><div class="d-stat"><p class="d-value">Phase 2</p><p class="d-label">TROUGH-2: first patient dosed Sep&nbsp;30, 2026</p></div><div class="d-stat"><p class="d-value">~72</p><p class="d-label">Patients planned</p></div></div>
+      </div>
+    </section>
+
+    <!-- Slide 4: Milestones -->
+    <section class="slide m-band" data-index="3">
+      <!-- Module: lisata.com "Join Our Team" dark photo band, light white heading, left-aligned copy -->
+      <img class="d-photo" src="assets/slide-4.jpg" alt="Illustrative image: people in a meeting, from lisata.com">
+      <div class="band-content">
+        <h2>Two Phase 2 Readouts Expected in 2027</h2>
+        <dl class="ms"><div><dt>Mid-2027</dt><dd>TROUGH-2 interim data and MAR005 Phase 3 dose selection</dd></div><div><dt>Q4 2027</dt><dd>Topline data: TYDAL Part B (severe hypertriglyceridemia) and TROUGH-2</dd></div><div><dt>H1 2028</dt><dd>Planned Phase 3 starts for MAR005 and MAR002</dd></div></dl>
+        <p class="band-note">Company timing as of December 2026; may change.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.svg" alt="Lisata Therapeutics, Inc." width="107" height="26">
+    <span id="ticker">NASDAQ:&nbsp;LSTA</span>
+  </header>
+
+  <!-- Slider controls: round buttons in the site's heading blue -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: MAR001"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: MAR002"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Milestones"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investors &amp; News</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>MAR001, MAR005 and MAR002 are investigational and not FDA-approved. Marea Therapeutics is owned by Lisata Therapeutics, Inc. Forward-looking statements, incl. trial timing and results. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
